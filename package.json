@@ -1,0 +1,57 @@
+{
+  "name": "quantum-protected-coin",
+  "version": "1.0.0",
+  "description": "Quantum Protected Coin is a Solana toolkit for deriving mint addresses from real IBM Quantum measurements. Commit the hash, mint, then reveal the bits for one-command verification. Explore Solana’s post-quantum migration roadmap and Helius’s research on quantum-resistant signatures and vaults.",
+  "main": "src/core.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/qpc.js launch -c examples/demo/coin.json --dry-run -k examples/demo-wallet.DO-NOT-FUND.json",
+    "verify:demo": "node bin/qpc.js verify -b examples/demo/bits.txt -f bbe1d931e4f93f5e4567f82ad1bfcae9d58215d8e0af8b6367f719b2047d4ea7 -a HmLRDu1BwcyYBLjoLNNc6uKi6kwDLewT1ovRvkzTc5oS"
+  },
+  "keywords": [
+    "solana",
+    "quantum",
+    "ibm-quantum",
+    "qiskit",
+    "spl-token",
+    "token-2022",
+    "memecoin",
+    "provably-fair",
+    "randomness"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.15",
+    "@solana/spl-token-metadata": "^0.1.6",
+    "@solana/web3.js": "^1.99.0",
+    "commander": "^15.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "type": "module",
+  "bin": {
+    "qpc": "bin/qpc.js"
+  },
+  "exports": {
+    ".": "./src/core.js",
+    "./stats": "./src/stats.js",
+    "./mint": "./src/mint.js",
+    "./certificate": "./src/certificate.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "config",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dinehcodes/QUANTUM"
+  }
+}

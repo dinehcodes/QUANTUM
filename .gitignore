@@ -1,0 +1,10 @@
+node_modules/
+# your unrevealed quantum bits — NEVER commit before launch
+quantum/out/
+commitment.json
+quantum-mint.json
+*.keypair.json
+id.json
+.env
+__pycache__/
+.DS_Store
