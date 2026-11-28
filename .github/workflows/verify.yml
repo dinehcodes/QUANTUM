@@ -1,0 +1,42 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+
+jobs:
+  node:
+    name: Tests and demo verification (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run verify:demo
+      - run: npm run demo
+      - name: Verify registry
+        run: |
+          node scripts/verify-registry.js >> "$GITHUB_STEP_SUMMARY"
+
+  python:
+    name: Independent Python verifier
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pynacl base58
+      - run: >
+          python quantum/verify.py examples/demo/bits.txt
+          --fingerprint bbe1d931e4f93f5e4567f82ad1bfcae9d58215d8e0af8b6367f719b2047d4ea7
+          --address HmLRDu1BwcyYBLjoLNNc6uKi6kwDLewT1ovRvkzTc5oS

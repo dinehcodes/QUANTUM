@@ -1,0 +1,13 @@
+{
+  "name": "QPC Demo",
+  "symbol": "DEMO",
+  "uri": "",
+  "decimals": 6,
+  "supply": 1000000000,
+  "bits": "examples/demo/bits.txt",
+  "expectedFingerprint": "bbe1d931e4f93f5e4567f82ad1bfcae9d58215d8e0af8b6367f719b2047d4ea7",
+  "program": "token-2022",
+  "revokeMint": true,
+  "revokeFreeze": true,
+  "revokeUpdate": false
+}
