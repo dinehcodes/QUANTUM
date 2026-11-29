@@ -1,0 +1,18 @@
+name: 🐞 Bug report
+description: Something in qpc doesn't work
+labels: [bug]
+body:
+  - type: input
+    id: command
+    attributes: { label: Command you ran, placeholder: "npx qpc launch -c my-coin.json -n devnet" }
+    validations: { required: true }
+  - type: textarea
+    id: output
+    attributes: { label: Output / error, render: shell }
+    validations: { required: true }
+  - type: input
+    id: env
+    attributes: { label: Environment, placeholder: "macOS 15, Node 22, qpc 1.0.0" }
+  - type: markdown
+    attributes:
+      value: "⚠️ Never paste private keys or unrevealed quantum bits in an issue."

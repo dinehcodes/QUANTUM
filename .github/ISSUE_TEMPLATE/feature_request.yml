@@ -1,0 +1,11 @@
+name: ✨ Feature request
+description: Suggest an idea for QPC
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What should QPC do? }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why is it useful? }

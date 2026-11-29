@@ -1,0 +1,26 @@
+name: 📜 Register a Quantum Protected Coin
+description: Ask for your coin to be added to the registry
+labels: [registry]
+body:
+  - type: input
+    id: symbol
+    attributes: { label: Symbol }
+    validations: { required: true }
+  - type: input
+    id: address
+    attributes: { label: Mint address }
+    validations: { required: true }
+  - type: input
+    id: fingerprint
+    attributes: { label: Pre-launch fingerprint (SHA-256) }
+    validations: { required: true }
+  - type: input
+    id: commit
+    attributes: { label: Link to the commitment post (before launch) }
+    validations: { required: true }
+  - type: input
+    id: job
+    attributes: { label: Quantum provider, backend and job id }
+  - type: textarea
+    id: bits
+    attributes: { label: Link to revealed bits }
