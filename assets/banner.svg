@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" role="img" aria-labelledby="title description">
+  <title id="title">Quantum Protected Coin</title>
+  <desc id="description">Solana mint address 8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#11131C"/><stop offset="1" stop-color="#07090E"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".76" cy=".46" r=".49">
+      <stop stop-color="#27244C"/><stop offset=".54" stop-color="#111626"/><stop offset="1" stop-color="#0B0D14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#9B8BFF"/><stop offset=".49" stop-color="#DEE5FE"/><stop offset="1" stop-color="#75F5CE"/>
+    </linearGradient>
+    <linearGradient id="lettering" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F7F9FF"/><stop offset="1" stop-color="#B9C1D5"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#BCC5F0" stroke-opacity=".14"/>
+    </pattern>
+    <radialGradient id="gridFade">
+      <stop stop-color="white"/><stop offset="1" stop-color="black"/>
+    </radialGradient>
+    <mask id="gridMask"><ellipse cx="1067" cy="252" rx="480" ry="332" fill="url(#gridFade)"/></mask>
+    <clipPath id="frame"><rect width="1440" height="500" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="500" fill="url(#background)"/>
+    <rect width="1440" height="500" fill="url(#light)"/>
+    <rect width="1440" height="500" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <g transform="translate(1084 247)">
+      <g fill="none" stroke="#9DABDB">
+        <circle r="176" opacity=".22" stroke-dasharray="2 7"/>
+        <circle r="149" opacity=".16"/>
+        <circle r="123" opacity=".17" stroke-dasharray="1 9"/>
+        <path d="M-199 0H199M0-199V199" opacity=".17"/>
+        <path d="M-181-51v-22h22m318 0h22v22m0 102v22h-22m-318 0h-22V51" opacity=".52"/>
+      </g>
+      <g fill="none" stroke="url(#spectrum)" stroke-width="1.5">
+        <ellipse rx="159" ry="60" transform="rotate(-28)" opacity=".73"/>
+        <ellipse rx="159" ry="60" transform="rotate(32)" opacity=".62"/>
+        <ellipse rx="148" ry="55" transform="rotate(90)" opacity=".4"/>
+      </g>
+      <g fill="#B2A5FF">
+        <circle cx="-137" cy="-69" r="4.3"/>
+        <circle cx="114" cy="94" r="3.1"/>
+        <circle cx="3" cy="-149" r="2.5"/>
+      </g>
+      <g fill="#78F4CE">
+        <circle cx="132" cy="-77" r="4.6"/>
+        <circle cx="-91" cy="97" r="3.2"/>
+        <circle cx="14" cy="146" r="2.8"/>
+      </g>
+      <circle r="72" fill="#121726" stroke="#BDC9F5" stroke-opacity=".34"/>
+      <circle r="66" fill="none" stroke="#C1CAF3" stroke-opacity=".11"/>
+      <path d="M9 34a39 39 0 1 1 23-19L47 30 33 44 18 29a37 37 0 0 1-9 5ZM0 17a19 19 0 1 0 0-38 19 19 0 0 0 0 38Z"
+            transform="translate(0 2)" fill="url(#spectrum)" fill-rule="evenodd"/>
+    </g>
+
+    <g font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+      <rect x="76" y="75" width="8" height="24" rx="4" fill="url(#spectrum)"/>
+      <text x="102" y="93" fill="#C5CBE0" font-size="17" font-weight="600" letter-spacing="3.3">SOLANA · QPC-1</text>
+      <text x="72" y="209" fill="url(#lettering)" font-size="112" font-weight="750">Quantum</text>
+      <text x="76" y="267" fill="#D9DFF4" font-size="44" font-weight="500">Protected Coin</text>
+
+      <rect x="76" y="340" width="689" height="82" rx="13" fill="#111622" stroke="#34405B"/>
+      <path d="M96 360h25" stroke="#80F3D0" stroke-width="2" stroke-linecap="round"/>
+      <text x="133" y="365" fill="#AEBBD2" font-size="13" font-weight="700" letter-spacing="2">SOLANA MINT ADDRESS</text>
+      <text x="96" y="397" fill="#EEF2FF" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24">8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1439" height="499" rx="27.5" fill="none" stroke="#5C668B" stroke-opacity=".55"/>
+</svg>
